@@ -1,0 +1,32 @@
+{
+  "name": "distribution-api",
+  "version": "1.0.0",
+  "description": "X402-compliant USDC Distribution API for splitting payments across multiple wallets",
+  "type": "module",
+  "main": "dist/src/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/server.js",
+    "dev": "tsx watch src/server.ts",
+    "test:x402-local": "tsx tests/test-x402-local.ts"
+  },
+  "dependencies": {
+    "@coinbase/x402": "^0.6.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "viem": "^2.31.3",
+    "x402-express": "^0.6.5"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.7",
+    "tsx": "^4.19.4",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
